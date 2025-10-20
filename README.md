@@ -26,7 +26,7 @@ Le projet est divisé en modules clairs avec des responsabilités uniques :
 -   `library.rkt`: Gestion de la collection de livres.
 -   `main.rkt`: Point d'entrée et interface en ligne de commande.
 
-Pour plus de détails, consultez le document d'architecture complet : [ARCHITECTURE.md](ARCHITECTURE.md).
+Pour plus de détails, consultez le document d'architecture complet : [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## 🛠️ Utilisation
 

@@ -12,26 +12,6 @@ L'architecture est organisée en couches, allant des fonctions les plus fondamen
 
 La structure des dépendances est linéaire et simple, ce qui évite les dépendances circulaires et facilite la maintenance.
 
-\`\`\`mermaid
-graph TD
-    A[main.rkt] --> B[analyzer.rkt];
-    A --> C[library.rkt];
-    B --> D[core-list.rkt];
-
-    subgraph "Couche Application"
-        A
-    end
-
-    subgraph "Couche Métier"
-        B
-        C
-    end
-
-    subgraph "Couche Utilitaire"
-        D
-    end
-\`\`\`
-
 -   **`main.rkt` (Point d'entrée)** : Dépend de tous les autres modules pour orchestrer la démonstration et l'analyse via la ligne de commande.
 -   **`analyzer.rkt` (Logique d'analyse)** : Contient la logique métier pour l'analyse de texte. Il dépend de `core-list.rkt` pour les opérations de base sur les listes.
 -   **`library.rkt` (Logique bibliothèque)** : Contient la logique métier pour la gestion de la bibliothèque. Il est autonome mais est utilisé par `main.rkt`.
