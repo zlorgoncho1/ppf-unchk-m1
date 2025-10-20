@@ -64,5 +64,5 @@ Le projet est structuré en trois modules principaux, fournissant un ensemble co
 
 ## 4. Lien OneCompiler
 
--   **Lien Gitub pour voir le projet complet**: 
+-   **Lien Gitub pour voir le projet complet et en detail**: https://github.com/zlorgoncho1/ppf-unchk-m1
 -   **Lien One Compiler:** https://onecompiler.com/racket/4427v4svw
