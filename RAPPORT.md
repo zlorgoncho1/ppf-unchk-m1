@@ -2,7 +2,7 @@
 
 **Auteur:** Papa Matar Diop
 **INE**: N00007620201
-**Email**: papamatar.diop@eyone.net
+**Email**: papamatar.diop@unchk.edu.sn
 **Cours**: PROGRAMMATION FONCTIONNELLE
 **Projet:** SYSTEME DE GESTION DE BIBLIOTHEQUE AVEC UN MINI-ANALYSEUR DE TEXTE EN SCHEME
 
