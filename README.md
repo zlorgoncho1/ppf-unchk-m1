@@ -57,11 +57,6 @@ Pour plus de détails, consultez le document d'architecture complet : [docs/ARCH
     make test
     ```
 
--   **Ouvrir un REPL interactif** pour tester le code en direct :
-    ```bash
-    make repl
-    ```
-
 ### Livraison du Projet
 
 -   **Créer une archive `.zip`** du projet complet :
